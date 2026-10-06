@@ -392,7 +392,7 @@ public void Initialize()
         }
 
         // Load Bans from cache when switching to Ban Management
-        if (module == "BanManagement" && BansListVM != null && BansListVM.Bans.Count == 0)
+        if (module == "Bans" && BansListVM != null && BansListVM.Bans.Count == 0)
         {
             Console.WriteLine("[DEBUG] Loading BansListVM from cache...");
             _ = BansListVM.LoadFromCacheCommand.ExecuteAsync(null);
